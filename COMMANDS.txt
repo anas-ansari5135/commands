@@ -1,0 +1,31 @@
+2. Step-by-Step Procedure (Git + GitHub)
+
+Step 1: Create Project Directory
+
+mkdir java-practical-2
+cd java-practical-2
+
+Step 2: Create Java Files
+nano InvertedHalfPyramid.java
+nano FullPyramid.java
+nano OddNumbers.java
+
+
+(Write the respective code in each file and save.)
+
+Step 3: Initialize Git
+git init
+
+Step 4: Add Files to Staging Area
+git add .
+
+Step 5: Commit the Files
+git commit -m "Added Java programs for Practical 2"
+
+Step 6: Create GitHub Repository Using Terminal
+gh repo create java-practical-2 --public --source=. --remote=origin
+
+Step 7: Push Code to GitHub
+git branch -M main
+git push -u origin main
+
